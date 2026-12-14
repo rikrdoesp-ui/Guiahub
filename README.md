@@ -27,3 +27,11 @@ Haz respaldos de vez en cuando: si borras los datos del navegador, se pierden.
 
 - `logo.svg`: ícono con el nombre y el lema (se adapta a modo claro y oscuro).
 - `icono.svg`: solo el ícono — el Puente de las Américas delante de la torre El Tornillo.
+
+## Cambiar el código
+
+`index.html` lleva una política de seguridad que solo ejecuta el código con su huella. Después de cada cambio en el `<script>` hay que actualizarla, o la app sale en blanco:
+
+```
+node csp.mjs
+```
